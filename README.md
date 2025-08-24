@@ -1,2 +1,0 @@
-# 250825_bom_exercise
-bom_exercise_preview
